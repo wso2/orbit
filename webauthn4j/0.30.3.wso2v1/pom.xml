@@ -24,6 +24,19 @@
     <name>WebAuthn4J</name>
     <description>WebAuthn4J orbit bundle</description>
 
+    <repositories>
+        <repository>
+            <id>wso2-readonly-nexus-group-wso2-public</id>
+            <name>WSO2 internal Repository (read-only)</name>
+            <url>https://maven.wso2.org/nexus/content/groups/wso2-public/</url>
+            <releases>
+                <enabled>true</enabled>
+                <updatePolicy>daily</updatePolicy>
+                <checksumPolicy>ignore</checksumPolicy>
+            </releases>
+        </repository>
+    </repositories>
+
     <dependencies>
         <dependency>
             <groupId>com.webauthn4j</groupId>
