@@ -24,6 +24,29 @@
     <name>WebAuthn4J</name>
     <description>WebAuthn4J orbit bundle</description>
 
+    <repositories>
+        <repository>
+            <id>wso2-readonly-nexus-group-wso2-public</id>
+            <name>WSO2 internal Repository (read-only)</name>
+            <url>https://maven.wso2.org/nexus/content/groups/wso2-public/</url>
+            <releases>
+                <enabled>true</enabled>
+                <updatePolicy>daily</updatePolicy>
+                <checksumPolicy>ignore</checksumPolicy>
+            </releases>
+        </repository>
+        <repository>
+            <id>wso2-nexus</id>
+            <name>WSO2 internal Repository</name>
+            <url>https://maven.choreolabs.com/nexus/repository/wso2-public/</url>
+            <releases>
+                <enabled>true</enabled>
+                <updatePolicy>daily</updatePolicy>
+                <checksumPolicy>ignore</checksumPolicy>
+            </releases>
+        </repository>
+    </repositories>
+
     <dependencies>
         <dependency>
             <groupId>com.webauthn4j</groupId>
@@ -56,13 +79,13 @@
         <repository>
             <id>wso2.releases</id>
             <name>WSO2 internal Repository</name>
-            <url>https://maven.wso2.org/nexus/content/repositories/releases/</url>
+            <url>https://maven.choreolabs.com/nexus/repository/releases/</url>
         </repository>
 
         <snapshotRepository>
             <id>wso2.snapshots</id>
             <name>Apache Snapshot Repository</name>
-            <url>https://maven.wso2.org/nexus/content/repositories/snapshots/</url>
+            <url>https://maven.choreolabs.com/nexus/repository/snapshots/</url>
         </snapshotRepository>
     </distributionManagement>
 
